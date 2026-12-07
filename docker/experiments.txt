@@ -1,0 +1,20 @@
+# name|folder|reference results file|octave opts struct|set (quick/all)
+sens_0.1E0.2P|data/ijrr/simulation_exp/sensitivity_test/0.1E0.2P/|0.1E0.2PResults.txt|struct()|all
+sens_0.1E1P|data/ijrr/simulation_exp/sensitivity_test/0.1E1P/|0.1E1PResults.txt|struct()|all
+sens_0.1E2P|data/ijrr/simulation_exp/sensitivity_test/0.1E2P/|0.1E2PResults.txt|struct()|all
+sens_5E0.2P|data/ijrr/simulation_exp/sensitivity_test/5E0.2P/|5E0.2PResults.txt|struct()|all
+sens_5E1P|data/ijrr/simulation_exp/sensitivity_test/5E1P/|5E1PResults.txt|struct()|quick
+sens_5E2P|data/ijrr/simulation_exp/sensitivity_test/5E2P/|5E2PResults.txt|struct()|all
+sens_10E0.2P|data/ijrr/simulation_exp/sensitivity_test/10E0.2P/|10E0.2PResults.txt|struct()|all
+sens_10E1P|data/ijrr/simulation_exp/sensitivity_test/10E1P/|10E1PResults.txt|struct()|all
+sens_10E2P|data/ijrr/simulation_exp/sensitivity_test/10E2P/|10E2PResults.txt|struct()|all
+config_target|data/ijrr/simulation_exp/config_test/target/|TargetResults.txt|struct()|all
+config_drone|data/ijrr/simulation_exp/config_test/drone/|DroneResults.txt|struct()|all
+config_full|data/ijrr/simulation_exp/config_test/full/|FullResults.txt|struct()|all
+poseloop_w_enc_noise|data/ijrr/simulation_exp/reproj_vs_poseloop_test/w_enc_noise/|PoseloopResults.txt|struct('reproj_error_formulation',0)|quick
+reproj_w_enc_noise|data/ijrr/simulation_exp/reproj_vs_poseloop_test/w_enc_noise/|ReprojResults.txt|struct('reproj_error_formulation',1)|quick
+poseloop_wo_enc_noise|data/ijrr/simulation_exp/reproj_vs_poseloop_test/wo_enc_noise/|PoseloopResults.txt|struct('reproj_error_formulation',0)|all
+reproj_wo_enc_noise|data/ijrr/simulation_exp/reproj_vs_poseloop_test/wo_enc_noise/|ReprojResults.txt|struct('reproj_error_formulation',1)|all
+multicamera|data/ijrr/simulation_exp/multicamera_test/|MultiCameraResults.txt|struct()|all
+hw_config1|data/ijrr/hardware_exp/config1/|slamResults.txt|struct('num_measurements',30,'sensors_file','sensorParams_nodist.txt')|quick
+hw_config2|data/ijrr/hardware_exp/config2/|targetResults.txt|struct('sensors_file','/tmp/config2_sensorParams_nodist.txt')|quick
